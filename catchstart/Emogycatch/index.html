@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel = "stylesheet" href = "style.css">
+</head>
+<body>
+   
+    <main class  = "game-container">
+    <header class = "score-board">
+   <div class="score-box">
+                ⭐ Score: <span id="score">0</span>
+            </div>
+
+            <div class="score-box">
+                🏆 Best: <span id="best">0</span>
+            </div>
+
+            <div class="score-box">
+                ❤️ Lives: <span id="lives">5</span>
+            </div>
+    </header>
+       <section class="game-area" id="gameArea">
+
+            <div class="game-title">
+                <h1>Emoji Catcher</h1>
+                <p>Catch the falling emojis!</p>
+            </div>
+
+            <div class="basket" id="basket">
+                🧺
+            </div>
+
+            <div class="game-over" id="gameOver">
+                <h2>Game Over!</h2>
+                <p>Your Score: <span id="finalScore">0</span></p>
+                <button id="restartBtn">Play Again</button>
+            </div>
+
+        </section>
+
+        <p class="instructions">
+            Move your basket using ← → arrow keys
+        </p>
+
+        <button id="startBtn">Start Game 🚀</button>
+
+    </main>
+    </div>
+    <script src = "script.js"></script>
+</body>
+</html>

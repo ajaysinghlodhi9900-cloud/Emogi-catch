@@ -1,0 +1,144 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: radial-gradient(circle at center,#42f587, #2D2926);
+    color: white;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.game-container {
+    width: min(95%, 1100px);
+    text-align: center;
+}
+
+.score-board {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.score-box {
+    flex: 1;
+    padding: 15px 10px;
+    border: 2px solid #8055ff;
+    border-radius: 18px;
+    background: #11102b;
+    box-shadow: 0 0 15px #693cff;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.score-box span {
+    color: #ffd43b;
+}
+
+.game-area {
+    position: relative;
+    height: 65vh;
+    min-height: 350px;
+    max-height: 600px;
+    overflow: hidden;
+    border: 1px solid #5839bd;
+    border-radius: 20px;
+    background:
+        radial-gradient(circle at 50% 70%, #25135d, transparent 55%),
+        linear-gradient(#09091e, #100b30);
+    box-shadow: 0 0 30px #4223a5;
+}
+
+.game-title {
+    position: absolute;
+    top: 12%;
+    width: 100%;
+    pointer-events: none;
+}
+
+.game-title h1 {
+    font-size: clamp(32px, 5vw, 55px);
+    color: #ffce56;
+    text-shadow: 0 0 20px #ffae00;
+}
+
+.game-title p {
+    margin-top: 12px;
+    color: #ddd2ff;
+}
+
+.basket {
+    position: absolute;
+    bottom: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 55px;
+    width: 90px;
+    z-index: 2;
+    user-select: none;
+}
+
+.instructions {
+    margin: 15px 0;
+    color: #c8b8ff;
+}
+
+button {
+    padding: 13px 30px;
+    border: none;
+    border-radius: 30px;
+    background: linear-gradient(#ED6F63,#10d291,#CED46A);
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 0 20px #713cff;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.06);
+    box-shadow: 0 0 30px #a14cff;
+}
+
+.game-over {
+    display: none;
+    position: absolute;
+    inset: 0;
+    z-index: 5;
+    background: rgba(5, 5, 20, 0.92);
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.game-over h2 {
+    color: #ffce56;
+    font-size: 40px;
+}
+
+@media (max-width: 600px) {
+    .score-box {
+        font-size: 13px;
+        padding: 12px 5px;
+    }
+
+    .game-area {
+        height: 65vh;
+    }
+}
+.falling-emoji {
+    position: absolute;
+    z-index: 2;
+    pointer-events: none;
+    user-select: none;
+}
